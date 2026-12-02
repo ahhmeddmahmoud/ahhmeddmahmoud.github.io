@@ -35,3 +35,7 @@ footer{text-align:center;padding:30px;color:var(--mut);border-top:1px solid #1f2
 .photo{width:300px;height:300px;flex:0 0 300px;border-radius:50%;overflow:hidden;background:#fff;border:4px solid var(--ac);box-shadow:0 0 70px rgba(76,201,240,.3)}
 .photo img{width:430px;height:auto;max-width:none;border-radius:0;border:0;box-shadow:none;margin:-45px 0 0 -65px;object-fit:fill}
 @media(max-width:800px){.photo{width:220px;height:220px;flex-basis:auto}.photo img{width:316px;margin:-33px 0 0 -48px}}
+
+.btn.whatsapp{display:inline-flex;align-items:center;gap:8px;border-color:#25d366;color:#25d366}
+.btn.whatsapp:hover{background:#25d366;color:#06101f}
+.btn.whatsapp svg{flex:0 0 auto}
